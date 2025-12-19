@@ -45,5 +45,13 @@ public class Vehiculo {
 	public void setPrestamo(Double prestamo) {
 		this.prestamo = prestamo;
 	}
+
+	@Override
+	public String toString() {
+		return "Vehiculo [matricula=" + matricula + ", marca=" + marca + ", modelo=" + modelo + ", prestamo=" + prestamo
+				+ "]";
+	}
+	
+	
 	
 }
